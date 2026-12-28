@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**aayurchaurasia/AayurChaurasia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aayur!
 
-Here are some ideas to get you started:
+## About Me
+- Computer Science student
+- Interested in Artificial Intelligence and Machine Learning
+- Learning Python, C++, and JavaScript
+- Exploring AI development and software engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages and Tools
+- Python
+- C++
+- JavaScript
+- Git
+- GitHub
+- VS Code
+- Ollama
+- swift
+- Java
+
+## Current Goals
+- Build AI projects
+- Learn machine learning
+- Improve my software engineering skills
+- Contribute to open-source projects
+
+## Projects
+
+
